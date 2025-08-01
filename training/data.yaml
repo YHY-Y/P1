@@ -1,0 +1,10 @@
+#경로
+path: D:/data_5_5_5888
+train: images/train
+val: images/val
+
+# Classes
+nc: 2  
+names: ["person", "non_person"]
+
+
